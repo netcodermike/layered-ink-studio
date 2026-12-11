@@ -17,7 +17,9 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Pick the Ink or Details layer, select a color and brush size, then drag to draw. Details render above Ink. Toggle either layer independently, undo strokes in reverse creation order, and export the visible composition at 1000 × 640.
+Pick the Ink or Details layer, select a color and brush size, then drag to draw. Details render above Ink. Toggle either layer independently, undo or redo strokes in creation order, and export the visible composition at 1000 × 640.
+
+Drawing reveals the active layer if it was hidden. A new stroke clears the redo history.
 
 The project lives in memory during the session. Export preserves the visible pixels.
 
