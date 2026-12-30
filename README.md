@@ -37,3 +37,9 @@ npm test
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
+
+## Symmetry brush
+
+Choose horizontal, vertical or four-way mirroring. Symmetry belongs to each new stroke. Hiding a layer, undoing or redoing a stroke handles its entire set of reflections.
+
+![Web preview of the new controls](docs/study.webp)
